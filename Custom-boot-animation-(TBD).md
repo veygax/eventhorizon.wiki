@@ -49,7 +49,7 @@ With the object still selected, press the `Tab` key to edit the model and move/r
 
 ---
 ### Step 3. Putting it to motion.
-Pres the autokeying button and set the end to 250, this is overkill but plentiful[^1].
+Press the autokeying button and set the end to 250, this is overkill but plentiful[^1].
 
 [^1]: This is optional, If you wish to make your animation a short loop, you can decrease this number to fit your animation.
 <img width="100%" alt="blender_3" style="height:auto;" src="https://github.com/user-attachments/assets/e9d791a8-952a-445a-ab88-90f904d5699a" />
