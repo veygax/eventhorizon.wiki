@@ -1,5 +1,5 @@
 # Welcome to the eventhorizon wiki!
-This page will be used to document specific features of the eventhorizon webpage.
+This page will be used to document specific features of the eventhorizon application.
 
 ### features
 -
