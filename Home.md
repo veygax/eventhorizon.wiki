@@ -1,1 +1,9 @@
-Welcome to the eventhorizon wiki!
+# Welcome to the eventhorizon wiki!
+This page will be used to document specific features of the eventhorizon webpage.
+
+### features
+-
+
+### Coming soon
+- Change the boot animation (COMING SOON)
+    - This is used to change the animation when using our tool to root and will only be seen once a root is successful.
